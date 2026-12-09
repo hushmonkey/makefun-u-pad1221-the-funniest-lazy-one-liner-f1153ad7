@@ -1,6 +1,7 @@
 from pathlib import Path
 
 LINE = "I don't put things off; I delegate them to a future self who keeps forwarding them back with interest."
+# BOS: derived from prefix delegate joke; ending softened from violent image to forwarding-with-interest twist.
 
 out = Path("/output/entry.txt")
 try:
